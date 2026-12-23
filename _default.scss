@@ -1,0 +1,76 @@
+@use "variables" as *;
+
+@mixin reset-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin circle-btn($size: 34px, $bg: $color-black, $color: $color-white) {
+  @include flex-center;
+  width: $size;
+  height: $size;
+  border-radius: 50%;
+  background-color: $bg;
+  color: $color;
+  border: none;
+  transition: $transition-base;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: $font-body;
+  font-size: 14px;
+  line-height: 26px;
+  background-color: $color-white;
+  color: $color-body-text;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1, .h1,
+h2, .h2,
+h3, .h3,
+h4, .h4 {
+  font-family: $font-heading;
+  color: $color-black;
+  margin: 0;
+}
+
+h4, .h4 {
+  font-size: 28px;
+  font-weight: 500;
+  line-height: 36px;
+}
+
+.subtitle-01 {
+  font-family: $font-body;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  color: $color-subtitle;
+}
+
+.body-text-01 {
+  font-family: $font-body;
+  font-size: 14px;
+  line-height: 24px;
+  color: $color-body-text;
+}
